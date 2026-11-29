@@ -1,3 +1,4 @@
+:root { --rose: #ff6b81; }
 /* ════════════════════════════════════════════════════════════
    Mohammed Nabil — portfolio
    Futuristic minimalism. Dark surface, violet + electric blue.
@@ -1275,6 +1276,10 @@ body.menu-open {
 .status--progress { color: var(--blue); }
 .status--experimental { color: var(--violet); }
 .status--planning { color: var(--dim); }
+
+.status--ongoing { color: var(--blue); }
+.status--discontinued { color: var(--rose); text-decoration: line-through; }
+
 
 /* 01 · panel + flow */
 .panel-body {

@@ -110,7 +110,7 @@ window.PORTFOLIO_EN = {
   },
 
   work: {
-    title: "Six projects, six states.",
+    title: "13 Projects, six states.",
     lead: "Every project states its real status: still being built, an experiment, or a plan. No claim here rests on a result that hasn't been measured.",
 
     qarmasha: {
@@ -149,6 +149,65 @@ window.PORTFOLIO_EN = {
       m3: "Draft",
       m4: "Edit",
     },
+        manhal: {
+      name: "Manhal Platform",
+      type: "Business project & digital platform ? Team",
+      desc: "An emerging digital platform involving human-team collaboration, operational coordination, progress monitoring, and reporting.",
+      n1: "Idea",
+      n2: "Planning",
+      n3: "Development",
+      n4: "Operations",
+    },
+    modyverse: {
+      name: "MODYVERSE AI STUDIO",
+      type: "AI & software development ? Personal / AI",
+      desc: "A local AI-assisted video production studio integrating scene editing, audio, character expressions, and production workflows.",
+      n1: "Requirements",
+      n2: "Build",
+      n3: "Testing",
+      n4: "Export",
+    },
+    land: {
+      name: "Client Land Location & GPS Documentation",
+      type: "Field project ? Individual",
+      desc: "Practical field assignment focused on land location identification, GPS data collection, and route documentation.",
+    },
+    portfolio: {
+      name: "Professional Digital Portfolio",
+      type: "Web development & identity ? Personal",
+      desc: "A bilingual professional portfolio designed to showcase projects, skills, and practical experience.",
+      m1: "Design",
+      m2: "Dev",
+      m3: "Review",
+      m4: "Publish",
+    },
+    gateway: {
+      name: "Mobile AI Gateway & Local Server",
+      type: "AI infrastructure & automation ? Research",
+      desc: "Exploratory initiative focused on repurposing smartphone hardware as a low-cost local server and communication gateway.",
+      s1: "Research",
+      s2: "Architecture",
+      s3: "Prototype",
+      s4: "Testing",
+    },
+    gaming: {
+      name: "Gaming Chaos & Funny Streamer Moments",
+      type: "Digital content project ? Personal",
+      desc: "Experimental digital content initiative focused on gaming entertainment, audience research, and production workflows.",
+      n1: "Research",
+      n2: "Strategy",
+      n3: "Production",
+      n4: "Evaluation",
+    },
+    clipping: {
+      name: "Content Clipping & Digital Media Initiative",
+      type: "Digital business ? Past experience",
+      desc: "Experimental initiative exploring short-form content production, stopped after operational and financial feasibility evaluation.",
+      n1: "Opportunities",
+      n2: "Production",
+      n3: "Feasibility",
+      n4: "Archive",
+    },
     dairy: {
       name: "Dairy production project",
       type: "Business project",
@@ -165,6 +224,8 @@ window.PORTFOLIO_EN = {
     progress: "In progress",
     experimental: "Experimental",
     planning: "Planning",
+    ongoing: "Ongoing",
+    discontinued: "Discontinued",
   },
 
   experience: {
