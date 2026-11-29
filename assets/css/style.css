@@ -137,6 +137,7 @@
 
 /* ---------- 02 · Tokens ---------- */
 :root {
+  --rose: #ff6b81;
   --bg: #07080c;
   --bg-2: #0a0c13;
   --surface: #10121b;
@@ -1276,6 +1277,8 @@ body.menu-open {
 .status--progress { color: var(--blue); }
 .status--experimental { color: var(--violet); }
 .status--planning { color: var(--dim); }
+.status--ongoing { color: var(--blue); }
+.status--discontinued { color: var(--rose); text-decoration: line-through; }
 
 .status--ongoing { color: var(--blue); }
 .status--discontinued { color: var(--rose); text-decoration: line-through; }
